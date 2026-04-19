@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <title>Rejestracja na maraton</title>
+    <link rel="stylesheet" href="../styles/style.css">
+</head>
+<body>
+    <h1>Zapisz się na maraton filmowy</h1>
+    <form action="potwierdzenie.php" method="post">
+        <label>Imię i nazwisko: <input type="text" name="imie_nazwisko" required></label><br><br>
+        <label>Adres email: <input type="email" name="email"></label><br><br>
+        <label>Ulubiony gatunek:
+            <select name="gatunek">
+                <option value="horror">Horror</option>
+                <option value="sci-fi">Sci-Fi</option>
+                <option value="dramat">Dramat</option>
+                <option value="komedia">Komedia</option>
+                <option value="thriller">Thriller</option>
+            </select>
+        </label><br><br>
+        <label>Preferowana pora:
+            <select name="pora">
+                <option value="15:00">Popołudnie (15:00)</option>
+                <option value="19:00">Wieczór (19:00)</option>
+                <option value="22:00">Noc (22:00)</option>
+            </select>
+        </label><br><br>
+        <label>Liczba uczestników: <input type="number" name="liczba_osob" min="1" max="10"></label><br><br>
+        <button type="submit">Zapisz się na maraton</button>
+    </form>
+</body>
+</html>
